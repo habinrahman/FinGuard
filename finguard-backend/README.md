@@ -1,3 +1,25 @@
+## ⚡ Quick Run
+
+```bash
+git clone https://github.com/habinrahman/FinGuard.git
+cd FinGuard/finguard-backend
+python -m venv venv
+source venv/bin/activate  # or venv\Scripts\activate on Windows
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+---
+
+## 2) Add a short “Demo Credentials / Roles” note
+
+```md
+## 🔐 Roles & Demo
+
+- VIEWER → read-only access
+- ANALYST → read + analytics
+- ADMIN → full access (create/update/delete)
+
+> To test full functionality, use an ADMIN user (update role via DB or API), then login again to refresh the JWT.
+
 # FinGuard — FastAPI Backend
 
 FinGuard is a production-oriented REST API for **personal and organizational financial tracking**. It gives authenticated users a secure place to record income and expenses, enforce **role-based access control (RBAC)**, and expose **aggregated dashboard analytics**—without mixing HTTP concerns with business rules or database access.
@@ -15,7 +37,7 @@ FinGuard is a production-oriented REST API for **personal and organizational fin
 - **Dashboard** endpoints using **optimized SQL aggregates** (single-query summaries, grouped breakdowns, recent rows).
 
 ---
-##  Highlights
+## 🔥 Highlights
 
 - Production-style FastAPI backend with clean layered architecture
 - Secure JWT authentication with direct bcrypt hashing (no passlib issues)
@@ -24,7 +46,7 @@ FinGuard is a production-oriented REST API for **personal and organizational fin
 - Clean separation of concerns (routes → services → models)
 - Fully documented APIs via Swagger (OpenAPI)
 
-##  API Demo Flow
+##  📸API Demo Flow
 
 1. Register a new user → `POST /auth/register`
 2. Login → `POST /auth/login`
@@ -36,7 +58,7 @@ FinGuard is a production-oriented REST API for **personal and organizational fin
 
 This demonstrates full authentication + RBAC + analytics flow.
 
-## What Makes This Project Strong
+## 💡 What Makes This Project Strong
 
 - Handles real-world backend concerns (auth, RBAC, validation, aggregation)
 - Uses service-layer architecture instead of mixing logic in routes
@@ -347,7 +369,7 @@ MIT License
 
 ---
 
-##  Author
+## 👨‍💻  Author
 
 Built by Habin Rahman as part of a backend engineering assignment.
 
